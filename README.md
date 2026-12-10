@@ -2,7 +2,7 @@
 
 <img src="assets/event-horizon.svg" width="100%" alt="Anukal Chutani — EX.IGNOTO, Event Horizon. Engineering beyond the known.">
 
-[**Portfolio ↗**](https://anukal-chutani.github.io) &nbsp; · &nbsp; [**YouTube ↗**](https://youtube.com/@ex.ignoto)
+[**Portfolio ↗**](https://anukal-chutani.github.io) &nbsp; · &nbsp; [**YouTube ↗**](https://youtube.com/@ex.ignoto) &nbsp; · &nbsp; [**X ↗**](https://x.com/EX_IGNOTO)
 
 `EXPLORING` &nbsp; / &nbsp; `ENGINEERING` &nbsp; / &nbsp; `CREATING`
 
