@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">EX.IGNOTO — Event Horizon</title><desc id="desc">Anukal Chutani. Engineering beyond the known. Ex nihilo ad infinitum.</desc>
+<defs><radialGradient id="space" cx="88%" cy="12%" r="88%"><stop stop-color="#4435A5"/><stop offset=".42" stop-color="#20183E"/><stop offset="1" stop-color="#070709"/></radialGradient><linearGradient id="ion"><stop stop-color="#B8A0FF"/><stop offset="1" stop-color="#89E4EF"/></linearGradient><clipPath id="frame"><rect width="1200" height="360" rx="20"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1200" height="360" fill="#070709"/><rect width="1200" height="360" fill="url(#space)"/>
+<g fill="none" stroke="#B8A0FF" stroke-width="1.3" opacity=".16" transform="rotate(-35 1040 100)"><ellipse cx="1040" cy="100" rx="100" ry="65"/><ellipse cx="1040" cy="100" rx="140" ry="91"/><ellipse cx="1040" cy="100" rx="180" ry="117"/><ellipse cx="1040" cy="100" rx="220" ry="143"/><ellipse cx="1040" cy="100" rx="260" ry="169"/><ellipse cx="1040" cy="100" rx="300" ry="195"/></g>
+<circle cx="58" cy="53" r="5" fill="#B8A0FF"/><text x="74" y="59" fill="#B8A0FF" font-family="monospace" font-size="15" letter-spacing="3">EX.IGNOTO / INDEPENDENT TECHNOLOGY ARCHIVE</text>
+<text x="54" y="148" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="76" letter-spacing="-4" fill="#F5F5F7">Anukal Chutani<tspan fill="#B8A0FF">.</tspan></text>
+<text x="58" y="192" font-family="Arial,Helvetica,sans-serif" font-size="28" fill="url(#ion)">Engineering beyond the known.</text>
+<text x="58" y="230" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#A8A4B5">Student · Developer · Creator of EX.IGNOTO</text>
+<path d="M58 265H1142" stroke="#B8A0FF" opacity=".27"/>
+<text x="58" y="299" font-family="monospace" font-size="16" letter-spacing="3" fill="#B8A0FF">EX NIHILO AD INFINITUM</text>
+<text x="58" y="323" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#A8A4B5">From nothing, to infinity.</text>
+<text x="1142" y="321" font-family="Arial,Helvetica,sans-serif" font-size="62" text-anchor="end" fill="url(#ion)">∞</text>
+</g><rect x=".5" y=".5" width="1199" height="359" rx="20" fill="none" stroke="#302941"/>
+</svg>
