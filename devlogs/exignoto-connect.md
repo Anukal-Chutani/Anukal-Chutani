@@ -2,56 +2,60 @@
 
 **Tap. Scan. Share.**
 
-An experiment in software-only NFC portfolio sharing using existing Android hardware.
+A native Android experiment in NFC URL sharing, offline QR connectivity and lightweight interface design.
 
-## 11 December 2026 — From idea to V3 design concept
+## Public milestone — Preview 1
 
-In roughly an hour of development, the project progressed from checking NFC capabilities to a working native Android prototype, a second interface iteration, and a third-generation design concept.
+Published on 11 December 2026.
 
-| Iteration | Milestone | Status |
-| --- | --- | --- |
-| V1 | Native Android APK, read-only NFC URL emulation and link sharing | Built and NFC sharing reported working on physical hardware |
-| V2 | Event Horizon styling, animated NFC indicator, QR code, copy and share controls | Built and installed successfully |
-| V2.1 | Replaced the default system QR dialog with a branded dark popup | Running on device |
-| V2.2 | Purple/cyan QR artwork and a conventional-contrast fallback | Patch prepared; not yet installed or device-tested |
-| V3 | Hybrid Event Horizon + Obsidian identity card, circular NFC control, dedicated QR screen | Design concept; implementation pending |
+- [Public source](https://github.com/Anukal-Chutani/exignoto-connect-preview)
+- [Download Preview 1](https://github.com/Anukal-Chutani/exignoto-connect-preview/releases/tag/v0.3.1-preview)
+
+The public preview contains a generic demonstration profile, an animated NFC readiness radar, read-only NFC URL emulation, offline QR codes and native link sharing. Editable profiles are not yet available. The earlier development history is retained privately.
+
+## Development milestones
+
+| Stage | Milestone |
+| --- | --- |
+| Foundation | Native Android APK and read-only NFC URL emulation |
+| Interface | Animated NFC indicator, QR and native sharing controls |
+| Refinement | Branded QR interface and UTF-8 source encoding fix |
+| Minimal Edition | Minimalist identity card and dedicated QR screen |
+| Radar | Animated NFC readiness indicator tied to activation state |
+| Public Preview 1 | Generic demo identity, clean public source and signed APK |
 
 ## Engineering approach
 
-- Confirmed Android NFC Host Card Emulation (HCE) support through ADB.
-- Set up Java 17 and Android API 36 command-line build tools on Windows ARM64.
-- Compiled Java and Android resources with javac and AAPT2, generated DEX bytecode with D8, and signed and verified a local development APK.
-- Installed and launched the APK with ADB, without Android Studio or Gradle.
-- Used a read-only NFC URL-sharing implementation; physical-device sharing was reported successful. Broader Android and iOS compatibility remains to be tested.
-- Added an offline QR image and ordinary link sharing as fallbacks.
+- Java 17 and Android API 36 command-line tools on Windows ARM64.
+- Native Android Views and Canvas animation, without external application libraries.
+- AAPT2, javac, D8 and APK signing through a PowerShell build script.
+- Physical-device installation through ADB and testing through Android Device Hub.
+- Read-only NFC Host Card Emulation with QR and native sharing as fallbacks.
+- Local release automation with source hash checks, NFC protocol tests, signature verification and SHA-256 checksum generation.
+
+## Validation and limitations
+
+The preview was built, signed and installed on physical Android hardware. The generic identity and active radar were confirmed visually. NFC protocol unit tests and APK signature verification passed. Broad end-to-end NFC and QR interoperability remains unverified. Android 11 is the minimum intended OS; Android 16 was used for physical-device testing.
+
+The readiness radar does not discover nearby devices. Preview 1 is a demonstration, not an app-store release.
 
 ## Lessons learned
 
-The original SDK installation syntax failed because the newer Android CLI uses slash-separated package names. Installing the platform and build tools using the new CLI resolved the issue.
-
-A QR styling patch exposed a Windows PowerShell 5.1 UTF-8 byte-order-mark issue: javac rejected the leading character. Writing the Java source as UTF-8 without BOM resolved the build issue.
-
-The next UI iteration should treat QR presentation as part of the design system while maintaining scanner-friendly contrast and quiet zones.
-
-## V3 design refinement — Minimal Edition
-
-The hybrid Event Horizon + Obsidian concept is being refined toward a matte background, restrained lavender accents, a simple identity card, responsive layout, accessible controls, and a dedicated scanner-friendly QR screen. V3 remains a design concept, not an implemented release.
-
-The available V1 and V2 source snapshots, reconstructed V2.1 patch, V2.2 candidate and V3 design documentation have been organized into a separate local Git history for publication. No private signing keys or device identifiers are included. The dedicated repository has not yet been published.
+- Install Android SDK platform-tools in the SDK directory for Device Hub integration.
+- Use UTF-8 without BOM when editing Java source through Windows PowerShell 5.1.
+- Preserve scanner-friendly QR contrast and quiet zones.
+- Keep signing keys outside public repositories and review source snapshots before distribution.
+- Separate private development history from public releases.
 
 ## Next milestones
 
-- Implement the V3 hybrid interface while preserving the working NFC engine.
-- Validate QR scanning and NFC sharing across compatible receiving devices.
-- Create a mobile-first portfolio sharing page.
-- Prepare sanitized source code and reproducible build documentation for publication.
+- Editable local profiles and dynamic QR generation.
+- Broader device compatibility testing and community feedback.
+- Extend release automation to new reviewed source snapshots.
+- Prepare for store distribution when the app is ready.
 
-## Project constraints
-
-Additional expenditure reported: **₹0**. Existing hardware, electricity and internet access are not included in this figure.
-
-The project is an experimental prototype, not a published app-store release. This log records development milestones; source code and V3 implementation are not included here yet.
+Additional development expenditure reported for Preview 1: ₹0, excluding existing hardware, electricity and internet.
 
 **EX.IGNOTO — Engineering beyond the known.**
 
-*Ex nihilo ad infinitum.*
+**Build. Ship. Evolve.**
