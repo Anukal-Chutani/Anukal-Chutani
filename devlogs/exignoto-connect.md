@@ -33,6 +33,12 @@ A QR styling patch exposed a Windows PowerShell 5.1 UTF-8 byte-order-mark issue:
 
 The next UI iteration should treat QR presentation as part of the design system while maintaining scanner-friendly contrast and quiet zones.
 
+## V3 design refinement — Minimal Edition
+
+The hybrid Event Horizon + Obsidian concept is being refined toward a matte background, restrained lavender accents, a simple identity card, responsive layout, accessible controls, and a dedicated scanner-friendly QR screen. V3 remains a design concept, not an implemented release.
+
+The available V1 and V2 source snapshots, reconstructed V2.1 patch, V2.2 candidate and V3 design documentation have been organized into a separate local Git history for publication. No private signing keys or device identifiers are included. The dedicated repository has not yet been published.
+
 ## Next milestones
 
 - Implement the V3 hybrid interface while preserving the working NFC engine.
