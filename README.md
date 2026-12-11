@@ -1,45 +1,49 @@
 <div align="center">
 
-<img src="assets/event-horizon.svg" width="100%" alt="Anukal Chutani — EX.IGNOTO, Event Horizon. Engineering beyond the known.">
+<img src="assets/event-horizon.svg" width="100%" alt="EX.IGNOTO — Event Horizon">
 
 [**Portfolio ↗**](https://anukal-chutani.github.io) &nbsp; · &nbsp; [**YouTube ↗**](https://youtube.com/@ex.ignoto) &nbsp; · &nbsp; [**X ↗**](https://x.com/EX_IGNOTO)
 
-`EXPLORING` &nbsp; / &nbsp; `ENGINEERING` &nbsp; / &nbsp; `CREATING`
+**Engineering beyond the known.**
+
+`BUILD` &nbsp; / &nbsp; `SHIP` &nbsp; / &nbsp; `EVOLVE`
 
 </div>
 
 ---
 
-### 01 / Beyond the known
+### 01 / EX.IGNOTO
 
-I'm a student and developer exploring computing, engineering, hardware and unconventional systems. I learn by building, experimenting, documenting results and investigating how technology works.
+An independent technology initiative focused on practical software, hardware experiments and unconventional computing systems.
 
-**Everything we know was once unknown.**
+Build useful things, publish early, learn from feedback and improve. Keep development lean without compromising privacy or security.
 
-EX.IGNOTO exists at the intersection of curiosity, technology and the unexplored. An independent archive of experiments, unconventional machines, computational endeavours and ideas brought into existence.
+### 02 / Published projects
 
-Not everything will work. Not everything will make sense. That is precisely the point.
+| Project | Description | Status |
+| :--- | :--- | :--- |
+| [**EX.IGNOTO Connect**](https://github.com/Anukal-Chutani/exignoto-connect-preview) | Native Android NFC and QR sharing with an animated readiness radar | `PREVIEW 1` |
+| [**Portfolio**](https://anukal-chutani.github.io) | Project archive and development updates | `LIVE` |
 
-### 02 / Project archive
+[Download Connect Preview 1](https://github.com/Anukal-Chutani/exignoto-connect-preview/releases/tag/v0.3.1-preview) · [Development log](devlogs/exignoto-connect.md)
+
+Connect currently ships with a demonstration identity. Editable profiles and dynamic QR generation are planned, not implemented in Preview 1.
+
+### 03 / Experiments and roadmap
 
 | Project | Exploration | Status |
 | :--- | :--- | :--- |
-| **PocketCluster V2** | Local-network distributed computing, worker discovery and workload balancing | `IN DEVELOPMENT` |
-| **NEXUS** | Personal computing infrastructure and self-hosted systems | `PROJECT` |
-| **NEXUS Mini** | Compact Raspberry Pi NAS with a custom enclosure | `PLANNED` |
-| [**EX.IGNOTO Connect**](https://github.com/Anukal-Chutani/exignoto-connect) | Native Android NFC and QR portfolio sharing | `PUBLIC PROTOTYPE` |
-| **EX.IGNOTO** | Technical experiments, documentation and creative work | `ACTIVE` |
-| [**Personal portfolio**](https://github.com/Anukal-Chutani/Anukal-Chutani.github.io) | An evolving archive of projects and technical interests | `LIVE` |
+| **EX.IGNOTO Studio** | Local video rendering and encoding benchmarks | `LOCAL PROTOTYPE` |
+| **PocketCluster V2** | Local-network distributed computing | `IN DEVELOPMENT` |
+| **NEXUS** | Repurposed hardware and self-hosted infrastructure | `LOCAL PROJECT` |
+| **NEXUS Mini** | Compact Raspberry Pi NAS concept | `PLANNED` |
+| **EX.IGNOTO XR** | Android intelligent-eyewear development | `EXPLORATION` |
 
-Project descriptions include design goals, not claims of completed features.
-
-### 03 / Areas of exploration
-
-`Software development` · `Linux` · `Distributed computing` · `Networking` · `Self-hosting` · `Hardware experimentation` · `Artificial intelligence`
+Design goals are not claims of completed features.
 
 ### 04 / Current focus
 
-Building PocketCluster V2 and developing an archive of reproducible experiments, practical systems and lessons learned along the way.
+Connect Preview 2: editable local profiles, dynamic QR codes and a repeatable release workflow. Broader device testing and store readiness remain future milestones.
 
 ---
 
@@ -47,10 +51,8 @@ Building PocketCluster V2 and developing an archive of reproducible experiments,
 
 **EX.IGNOTO**
 
-*The creator is irrelevant. The creation is not.*
+Engineering beyond the known.
 
-**EX NIHILO AD INFINITUM**
-
-*From nothing, to infinity.* ∞
+**Build. Ship. Evolve.**
 
 </div>
