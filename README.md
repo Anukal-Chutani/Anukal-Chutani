@@ -27,7 +27,7 @@ Not everything will work. Not everything will make sense. That is precisely the 
 | **PocketCluster V2** | Local-network distributed computing, worker discovery and workload balancing | `IN DEVELOPMENT` |
 | **NEXUS** | Personal computing infrastructure and self-hosted systems | `PROJECT` |
 | **NEXUS Mini** | Compact Raspberry Pi NAS with a custom enclosure | `PLANNED` |
-| [**EX.IGNOTO Connect**](devlogs/exignoto-connect.md) | Native Android NFC and QR portfolio sharing | `WORKING PROTOTYPE` |
+| [**EX.IGNOTO Connect**](https://github.com/Anukal-Chutani/exignoto-connect) | Native Android NFC and QR portfolio sharing | `PUBLIC PROTOTYPE` |
 | **EX.IGNOTO** | Technical experiments, documentation and creative work | `ACTIVE` |
 | [**Personal portfolio**](https://github.com/Anukal-Chutani/Anukal-Chutani.github.io) | An evolving archive of projects and technical interests | `LIVE` |
 
